@@ -1,33 +1,112 @@
-Hi there 👋 I am Mayank Srivastava currently studying B-Teck in Computer Science Engineering in VIT Chennai.
+# Hi there 👋, I'm Mayank Srivastava
 
-I believe good engineering is less about tools and more about thinking clearly, automating wisely, and documenting properly.
+🎓 Computer Science Engineering Student at VIT Chennai
 
----
+I'm interested in building reliable data systems, intelligent applications,
+and automated workflows. My focus is on understanding how systems work,
+designing solutions thoughtfully, and making processes more efficient
+through code and automation.
 
-## 🔧 What I’m Learning & Working On
+I believe good engineering is not just about using tools—it's about
+thinking clearly, solving problems systematically, and building systems
+that are reliable, maintainable, and well-documented.
 
-- Automation using scripts, workflows, and scheduled tasks  
-- DevOps fundamentals (CI/CD concepts, pipelines, monitoring)  
-- Data handling, analysis, and basic data pipelines  
-- Programming foundations (Python, Java, Kotlin)  
-- Web fundamentals (HTML, basic frontend structure)
-- Android Application Development
+## 🚀 What I'm Learning & Building
 
-## 🧠 Core Skills (Working on Apparently 😊)
+- 📊 Data Engineering — SQL, data processing, data modeling, and
+  foundational data pipeline concepts.
+- 🤖 AI & Machine Learning — Model training, evaluation, and
+  deep learning experimentation.
+- 🧠 Natural Language Processing — Text processing, semantic similarity,
+  and document similarity analysis.
+- ⚙️ Automation & AI Agents — Script-based automation, scheduled
+  workflows, and MCP-based tool integration.
+- 🐧 Linux & Infrastructure — Linux administration, Docker fundamentals,
+  service monitoring, and server-side experimentation.
+- 💻 Software Development — Python, Java, Kotlin, and programming
+  fundamentals.
 
-- Programming: Python, Java, Kotlin  
-- Web: HTML (structure, tags, forms, semantic elements)  
-- Automation: Task scheduling, workflow automation, scripting  
-- Data: Data cleaning, basic analysis, dashboards  
-- Tools: Git, GitHub, Excel, Linux,  
+## 🛠️ Technical Skills
+
+### Programming
+- Python
+- Java
+- Kotlin
+- SQL
+
+### Data Engineering & Analytics
+- Data cleaning and processing
+- Relational databases and SQL
+- Data modeling fundamentals
+- OLTP and OLAP concepts
+- Fact and dimension tables
+- Exploratory data analysis
+
+### AI & Machine Learning
+- Machine Learning and Deep Learning fundamentals
+- PyTorch
+- Natural Language Processing
+- Sentence Transformers
+- TF-IDF and text similarity
+- Model evaluation and experimentation
+
+### Automation & Infrastructure
+- Python scripting and workflow automation
+- Scheduled tasks
+- Linux and Bash fundamentals
+- Docker fundamentals
+- Git and GitHub
+- Server monitoring and service management
+- Model Context Protocol (MCP) fundamentals
+
+### Tools & Technologies
+- Git and GitHub
+- Jupyter Notebook
+- Anaconda and Conda
+- Flask
+- Excel
+- Ubuntu
+
+## 📂 Projects & Experience
+
+### 🌱 Plant Disease Classification
+Worked on deep learning experiments using the PlantDoc dataset,
+exploring model architectures, training strategies, and evaluation
+metrics for plant disease classification.
+
+### 📝 NLP-Based Document Similarity Analysis
+Worked on a document similarity system supporting PDF and DOCX files,
+using text preprocessing, TF-IDF, and sentence embeddings to analyze
+similarity between documents.
+
+### 🖥️ Server Monitoring Dashboard
+Worked on a self-hosted monitoring dashboard involving Linux server
+metrics, Docker containers, service health, and infrastructure monitoring.
+
+### 🤖 AI Agent & MCP Integration
+Experimented with MCP-based tool integration, Python utilities,
+AI model APIs, and debugging tool-driven workflows.
+
+## 📚 Certifications & Learning
+
+- IBM Introduction to Data Engineering
+- Advanced SQL — HackerRank preparation / certification progress
+- Ongoing learning in Data Engineering, Data Modeling, AI, and ML
+
+## 🎯 Current Focus
+
+- Strengthening SQL and data modeling fundamentals
+- Learning dimensional modeling and analytical database design
+- Developing a stronger foundation in Data Engineering
+- Improving practical AI/ML and NLP skills
+- Exploring automation and AI-powered data workflows
+- Building projects that demonstrate practical engineering skills
 
 ## 📫 Connect With Me
 
-- GitHub: https://github.com/Mayank-Srivastava241/Mayank-Srivastava241
-- LinkedIn: https://www.linkedin.com/in/mayank-srivastava-240806-/
+- GitHub: [Mayank Srivastava](https://github.com/Mayank-Srivastava241)
+- LinkedIn: [Mayank Srivastava](https://www.linkedin.com/in/mayank-srivastava-240806-/)
 
+---
 
-
-
-
-
+💡 Always learning, building, experimenting, and improving.
